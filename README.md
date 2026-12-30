@@ -2,9 +2,9 @@
 
 These listings mention a CPA as preferred, optional or a plus. Check the full description for other required credentials.
 
-**202 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
+**195 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
 
-[All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions)
+[Search by employer or location](https://sawell.app/accounting-jobs?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions)
 
 | Company | Role | Location | Posting mentions | Posted |
 | --- | --- | --- | --- | --- |
@@ -183,7 +183,6 @@ These listings mention a CPA as preferred, optional or a plus. Check the full de
 | AutoZone | [Senior Financial Analyst, Merchandise Inventory](https://sawell.app/jobs/senior-financial-analyst-merchandise-inventory-at-autozone-cj_ac37716a7e5b81ff59a973b0bd9b0e177863e808?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Memphis, TN | CPA preferred | 2026-12-02 |
 | Included Health | [Sr. Accountant](https://sawell.app/jobs/sr-accountant-at-included-health-cj_bc6317db4bd36ae0c77ad5c1f6c3dc9fa3117a2e?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | US | CPA preferred | 2026-12-02 |
 | Zumiez | [Senior Accountant](https://sawell.app/jobs/senior-accountant-at-zumiez-cj_e6716762479dff6600a3df42b79b47de1b00c067?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Lynnwood, WA | CPA preferred | 2026-12-02 |
-| CIM Group, LP | [Sr. Accountant](https://sawell.app/jobs/sr-accountant-at-cim-group-lp-cj_639044c33e2960351bc44bf03ed53bdf31b9bcc0?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Los Angeles, CA | CPA preferred | 2026-12-02 |
 | Plasma-Therm | [Staff Accountant](https://sawell.app/jobs/staff-accountant-at-plasma-therm-cj_d61eb68241af9e257400172459ae41335d740304?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | St. Petersburg, FL | CPA preferred | 2026-12-02 |
 | Red Bull | [Sr. Accountant](https://sawell.app/jobs/sr-accountant-at-red-bull-cj_800953c313b4bc7b3c784e21155731c8c39ef000?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Santa Monica, CA | CPA preferred | 2026-12-02 |
 | L'Oréal | [Sr Financial Analyst - A&amp;P PPD Finance](https://sawell.app/jobs/sr-financial-analyst-a-p-ppd-finance-at-l-oreal-cj_4cad252f64a349baeced219f66178d0f024a2de4?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | New York City, NY | CPA preferred | 2026-12-02 |
@@ -204,9 +203,3 @@ These listings mention a CPA as preferred, optional or a plus. Check the full de
 | Addepar | [Senior Accountant](https://sawell.app/jobs/senior-accountant-at-addepar-cj_26e60e9d14bc7ecbfd6b1842d930985c712555ac?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | New York City, NY | CPA preferred | 2026-11-30 |
 | Skilled Wound Care | [Senior Accounting Manager - Healthcare](https://sawell.app/jobs/senior-accounting-manager-healthcare-at-skilled-wound-care-cj_839bc60934dc53045cc1ce0c98db750cbe533fcb?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Playa Vista, CA | CPA preferred | 2026-11-30 |
 | SMC | [Internal Auditor](https://sawell.app/jobs/internal-auditor-at-smc-cj_dc700e3f94c6698d6bf0c3a55ab66484b798fb38?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Noblesville, IN | CPA preferred | 2026-11-30 |
-| The RMR Group | [Senior Portfolio Accountant](https://sawell.app/jobs/senior-portfolio-accountant-at-the-rmr-group-cj_ed0083d5584066dae0ef7539515474745c51c514?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Newton, MA | CPA preferred | 2026-11-30 |
-| GE Vernova | [Lead Finance Specialist 1 - Accounting Operations](https://sawell.app/jobs/lead-finance-specialist-1-accounting-operations-at-ge-vernova-cj_97cb9c1e6b42ec5a59d4d9be9288ba9927759c6b?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Atlanta, GA | CPA preferred | 2026-11-30 |
-| EverTrue | [Senior Accountant](https://sawell.app/jobs/senior-accountant-at-evertrue-cj_e42ab77e425cc3352518464e5fc5148a68ae7b73?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | St. Louis, MO | CPA preferred | 2026-11-30 |
-| The Hartford | [Sr. Accountant](https://sawell.app/jobs/sr-accountant-at-the-hartford-cj_945fa409e1ea8103f99c0e19e8813b29762ab516?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Hartford, CT | CPA preferred | 2026-11-30 |
-| Cornerstone OnDemand | [Jr. Accountant Entry (HV)](https://sawell.app/jobs/jr-accountant-entry-hv-at-cornerstone-ondemand-cj_6478d45e14b1ee2b272c68b53261448818fc0487?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Chicago, IL | CPA preferred | 2026-11-29 |
-| Cornerstone OnDemand | [Jr. Accountant Entry (HV) - remote](https://sawell.app/jobs/jr-accountant-entry-hv-remote-at-cornerstone-ondemand-cj_04bfc75e451ecc364f2529b7ac25cc05c02e4427?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Chicago, IL | CPA preferred | 2026-11-29 |

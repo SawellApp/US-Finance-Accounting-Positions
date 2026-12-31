@@ -6,6 +6,8 @@ These listings mention a CPA as preferred, optional or a plus. Check the full de
 
 [Search by employer or location](https://sawell.app/accounting-jobs?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions)
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 | Company | Role | Location | Posting mentions | Posted |
 | --- | --- | --- | --- | --- |
 | Houston Independent School District | [Executive Director - Medicaid Program Accountant (Finance &amp; Accounting)](https://sawell.app/jobs/executive-director-medicaid-program-accountant-finance-accounting-at-houston-independent-school-district-cj_7b5a7721b6c80f1f28ea8aa106036169587c8627?utm_source=github&utm_medium=list&utm_campaign=us-finance-accounting-positions) | Houston, TX | CPA preferred | 2026-12-24 |
